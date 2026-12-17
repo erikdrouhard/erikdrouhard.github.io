@@ -1,0 +1,12 @@
+{
+  "format": "graphical-project-v1",
+  "id": "erikdrouhard-portfolio",
+  "active": "graphical",
+  "themes": [
+    {
+      "id": "graphical",
+      "name": "Erik Drouhard",
+      "path": "themes/graphical.json"
+    }
+  ]
+}

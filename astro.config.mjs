@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "astro/config";
 import mdx from "@astrojs/mdx";
+import react from "@astrojs/react";
 
 /**
  * The retired stylesheets, components, and experiments live at
@@ -37,7 +38,8 @@ function dropPublicArchive() {
 // /work/... and /assets/... URL the old site already published.
 export default defineConfig({
   site: "https://erikdrouhard.github.io",
-  integrations: [mdx(), dropPublicArchive()],
+  // react() serves the development-only Graphical editor island in BaseLayout.
+  integrations: [mdx(), react(), dropPublicArchive()],
   build: { format: "directory" },
   redirects: {
     // The Copilot Studio + CoreAI story lives at /work/microsoft/ now.

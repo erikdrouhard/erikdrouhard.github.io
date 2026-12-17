@@ -1,0 +1,296 @@
+{
+  "document": {
+    "theme": {
+      "colors": {
+        "light": {
+          "color-1": "#346845",
+          "color-2": "#75496f",
+          "color-3": "#465988",
+          "color-4": "#7d4e2c",
+          "color-5": "#086675",
+          "neutral-1": "#ffffff",
+          "neutral-2": "#f2f2f2",
+          "neutral-3": "#e6e6e6",
+          "neutral-4": "#d9d9d9",
+          "neutral-5": "#bfbfbf",
+          "neutral-6": "#8c8c8c",
+          "neutral-7": "#666666",
+          "neutral-8": "#474747",
+          "neutral-9": "#242424",
+          "neutral-10": "#000000",
+          "success": "#76ef6b",
+          "warning": "#ffa344",
+          "error": "#ff5263"
+        },
+        "dark": {
+          "color-1": "#abc6b2",
+          "color-2": "#ceb5ca",
+          "color-3": "#b2bed8",
+          "color-4": "#d3b8a6",
+          "color-5": "#a1c5cd",
+          "neutral-1": "#0b0b0b",
+          "neutral-2": "#171717",
+          "neutral-3": "#232323",
+          "neutral-4": "#303030",
+          "neutral-5": "#484848",
+          "neutral-6": "#797979",
+          "neutral-7": "#9d9d9d",
+          "neutral-8": "#bbbbbb",
+          "neutral-9": "#dddddd",
+          "neutral-10": "#ffffff",
+          "success": "#76ef6b",
+          "warning": "#ffa344",
+          "error": "#ff5263"
+        }
+      },
+      "fonts": {
+        "body": {
+          "family": "\"Newsreader Variable\", \"Newsreader\", Georgia, \"Times New Roman\", serif",
+          "weights": {
+            "regular": 400,
+            "medium": 500,
+            "heavy": 700
+          }
+        },
+        "display": {
+          "family": "\"Newsreader Variable\", \"Newsreader\", Georgia, \"Times New Roman\", serif",
+          "weights": {
+            "regular": 400,
+            "medium": 500,
+            "heavy": 700
+          }
+        },
+        "data": {
+          "family": "\"JetBrains Mono Variable\", \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "weights": {
+            "regular": 400,
+            "medium": 500,
+            "heavy": 700
+          }
+        }
+      },
+      "spacing": {
+        "zero": 0,
+        "xxs": 12,
+        "xs": 16,
+        "s": 20,
+        "m": 36,
+        "l": 54,
+        "xl": 72,
+        "xxl": 112
+      },
+      "radius": {
+        "zero": 0,
+        "xs": 2,
+        "s": 4,
+        "m": 8,
+        "l": 12,
+        "xl": 16,
+        "full": 9999
+      },
+      "border": {
+        "none": 0,
+        "s": 1,
+        "m": 1,
+        "l": 2
+      },
+      "animation": {
+        "duration": 150,
+        "easing": [
+          0,
+          0,
+          0.58,
+          1
+        ],
+        "large": {
+          "duration": 450,
+          "easing": [
+            0,
+            0,
+            0.58,
+            1
+          ]
+        },
+        "popupScale": 1,
+        "pressDistance": 0
+      }
+    }
+  },
+  "roleMap": {
+    "version": 1,
+    "profile": "css-variables",
+    "modes": {
+      "kind": "attribute",
+      "attribute": "data-theme",
+      "dark": "dark",
+      "light": "light"
+    },
+    "appearance": {
+      "initial": {
+        "navigation": "blended",
+        "grouping": "spacing",
+        "surface": "flat"
+      },
+      "navigation": {
+        "selector": ".site-nav"
+      }
+    },
+    "tokens": [
+      {
+        "variable": "--page-site",
+        "token": "neutral-1",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--font-primary",
+        "token": "font.body",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--font-mono",
+        "token": "font.data",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--space-1",
+        "token": "space.xxs",
+        "format": "px",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--space-2",
+        "token": "space.xs",
+        "format": "px",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--space-3",
+        "token": "space.s",
+        "format": "px",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--space-4",
+        "token": "space.m",
+        "format": "px",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--space-5",
+        "token": "space.l",
+        "format": "px",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--space-6",
+        "token": "space.xl",
+        "format": "px",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--space-7",
+        "token": "space.xxl",
+        "format": "px",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--border-width",
+        "token": "border.s",
+        "format": "px",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      },
+      {
+        "variable": "--focus-width",
+        "token": "focus.width",
+        "format": "px",
+        "defined": {
+          "path": "src/styles/tokens.css",
+          "selector": ":root"
+        }
+      }
+    ],
+    "fixed": [
+      "--text",
+      "--primary",
+      "--duration",
+      "--duration-slow",
+      "--page-dark",
+      "--text-dark",
+      "--neutral-100",
+      "--neutral-900",
+      "--neutral-1000",
+      "--text-muted",
+      "--line",
+      "--surface",
+      "--primary-hover",
+      "--accent",
+      "--accent-soft",
+      "--track-caps",
+      "--display-1",
+      "--display-2",
+      "--display-2-mobile",
+      "--display-3",
+      "--body",
+      "--body-small",
+      "--type-meta"
+    ]
+  },
+  "source": {
+    "light": {
+      "--page-site": "oklch(1 0 0)",
+      "--text": "oklch(0 0 0)",
+      "--primary": "oklch(.47 .08 153)",
+      "--font-primary": "\"Newsreader Variable\", \"Newsreader\", Georgia, \"Times New Roman\", serif",
+      "--font-mono": "\"JetBrains Mono Variable\", \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "--space-1": "12px",
+      "--space-2": "16px",
+      "--space-3": "20px",
+      "--space-4": "36px",
+      "--space-5": "54px",
+      "--space-6": "72px",
+      "--space-7": "112px",
+      "--border-width": "1px",
+      "--focus-width": "2px",
+      "--duration": "150ms",
+      "--duration-slow": "450ms"
+    },
+    "dark": {
+      "--page-site": "oklch(.15 0 0)",
+      "--text": "oklch(1 0 0)",
+      "--primary": "oklch(.8 .04 153)"
+    }
+  }
+}

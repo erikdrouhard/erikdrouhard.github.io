@@ -2,9 +2,13 @@
 import { ClientRouter } from "astro:transitions";
 import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
+import EditorRoot from "../../graphical/editor-root";
 
 import "@fontsource-variable/newsreader";
 import "@fontsource-variable/jetbrains-mono";
+// Graphical's generated theme defines the variables tokens.css aliases, so it
+// loads first; production uses it too.
+import "../../graphical/generated/theme.css";
 // tokens.css is the whole design system and must land first: every other
 // stylesheet reads from it and writes no literals of its own.
 import "../styles/tokens.css";
@@ -95,26 +99,54 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       smoke keeps drifting through a page change instead of restarting — and
       field.js can adopt the running loop rather than building a second one.
     */}
-    <canvas id="field" aria-hidden="true" transition:persist></canvas>
+    {import.meta.env.DEV ? (
+      /* Development only: the Graphical editor wraps the visible page. */
+      <EditorRoot client:load route={Astro.url.pathname}>
+        <canvas id="field" aria-hidden="true" transition:persist></canvas>
 
-    <div class={shellClassName}>
-      <Nav />
-      <slot />
-      <Footer />
-      {/*
-        Anything a page wants to hang below the footer but still inside the
-        shell — /about/ puts the Easter-egg pocket here so the button is the
-        last thing in the tab order and outside main.view.
-      */}
-      <slot name="after-footer" />
-    </div>
-    {/*
-      Outside the shell on purpose: .shell goes inert and takes a transform
-      while the Easter-egg sheet is up, and both would capture an overlay
-      placed inside it — inert would kill the Close button, and a transformed
-      ancestor becomes the containing block for position: fixed.
-    */}
-    <slot name="overlay" />
+        <div class={shellClassName}>
+          <Nav />
+          <slot />
+          <Footer />
+          {/*
+            Anything a page wants to hang below the footer but still inside the
+            shell — /about/ puts the Easter-egg pocket here so the button is the
+            last thing in the tab order and outside main.view.
+          */}
+          <slot name="after-footer" />
+        </div>
+        {/*
+          Outside the shell on purpose: .shell goes inert and takes a transform
+          while the Easter-egg sheet is up, and both would capture an overlay
+          placed inside it — inert would kill the Close button, and a transformed
+          ancestor becomes the containing block for position: fixed.
+        */}
+        <slot name="overlay" />
+      </EditorRoot>
+    ) : (
+      <Fragment>
+        <canvas id="field" aria-hidden="true" transition:persist></canvas>
+
+        <div class={shellClassName}>
+          <Nav />
+          <slot />
+          <Footer />
+          {/*
+            Anything a page wants to hang below the footer but still inside the
+            shell — /about/ puts the Easter-egg pocket here so the button is the
+            last thing in the tab order and outside main.view.
+          */}
+          <slot name="after-footer" />
+        </div>
+        {/*
+          Outside the shell on purpose: .shell goes inert and takes a transform
+          while the Easter-egg sheet is up, and both would capture an overlay
+          placed inside it — inert would kill the Close button, and a transformed
+          ancestor becomes the containing block for position: fixed.
+        */}
+        <slot name="overlay" />
+      </Fragment>
+    )}
 
     <script>
       import "../scripts/site.js";

@@ -7,8 +7,8 @@
 
 html,
 body {
-  margin: 0;
-  padding: 0;
+  margin: var(--space-zero);
+  padding: var(--space-zero);
 }
 
 body {
@@ -203,7 +203,7 @@ kbd.hot {
 .card.close-card {
   margin-top: var(--space-7);
   padding: var(--feature-card-padding);
-  gap: 0;
+  gap: var(--space-zero);
   cursor: pointer;
 }
 .close-card .close-line {
@@ -251,7 +251,7 @@ kbd.hot {
 }
 .section-head h2 {
   color: var(--text-muted);
-  margin: 0;
+  margin: var(--space-zero);
 }
 .section-head .count {
   color: var(--text-muted);
@@ -336,11 +336,11 @@ kbd.hot {
 }
 
 .card h2 {
-  margin: 0;
+  margin: var(--space-zero);
   color: var(--text);
 }
 .card p {
-  margin: 0;
+  margin: var(--space-zero);
   color: var(--text);
 }
 
@@ -466,7 +466,7 @@ kbd.hot {
   margin: 0 0 var(--space-1);
 }
 .case-meta dd {
-  margin: 0;
+  margin: var(--space-zero);
   font: var(--type-body);
   color: var(--text);
 }
@@ -534,7 +534,7 @@ kbd.hot {
   overflow-x: auto;
 }
 .prose pre code {
-  padding: 0;
+  padding: var(--space-zero);
   background: none;
   border: none;
   font: var(--type-meta);
@@ -609,7 +609,7 @@ kbd.hot {
 }
 .case-nav h4 {
   font: var(--type-title);
-  margin: 0;
+  margin: var(--space-zero);
   color: var(--text);
 }
 .case-nav .next {
@@ -703,7 +703,7 @@ kbd.hot {
   margin: 0 0 var(--space-3);
 }
 .work-head :is(h1, h2) {
-  margin: 0;
+  margin: var(--space-zero);
 }
 .back-row {
   margin-bottom: var(--space-4);
@@ -749,7 +749,7 @@ button.btn {
   color: var(--text);
 }
 .portrait {
-  margin: 0;
+  margin: var(--space-zero);
   padding: var(--space-1);
   position: relative;
   background: var(--surface);
@@ -770,7 +770,7 @@ button.btn {
   cursor: pointer;
 }
 .view-work-card .close-line {
-  margin: 0;
+  margin: var(--space-zero);
 }
 
 @media (max-width: 809.98px) {
@@ -786,7 +786,7 @@ button.btn {
   gap: var(--space-1);
   background: none;
   border: none;
-  padding: 0;
+  padding: var(--space-zero);
   color: var(--text-muted);
   cursor: pointer;
   transition: color var(--duration) ease-out;
@@ -949,7 +949,7 @@ html:has(.about-page) {
 
 /* The shell’s bottom padding becomes the discovery pocket below. */
 .about-page .shell {
-  padding-bottom: 0;
+  padding-bottom: var(--space-zero);
 }
 
 /* The clip that hides the button. Its height is what .shell gave up — the same
@@ -1026,7 +1026,7 @@ html:has(.about-page) {
 /* The status line takes the slack so Close sits hard right. */
 .egg-status {
   flex: 1;
-  margin: 0;
+  margin: var(--space-zero);
   color: var(--text-muted);
 }
 

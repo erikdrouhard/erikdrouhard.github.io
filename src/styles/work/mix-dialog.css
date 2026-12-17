@@ -14,18 +14,18 @@
 }
 
 .mix-main {
-  padding-bottom: 0;
+  padding-bottom: var(--space-zero);
   align-items: stretch;
 }
 
 .mix-content {
-  gap: 0;
+  gap: var(--space-zero);
   color: var(--text);
 }
 
 /* Zero-specificity reset: any class on the element wins over it. */
 .mix-content :where(h1, h2, h3, p, figure, dt, dd) {
-  margin: 0;
+  margin: var(--space-zero);
 }
 
 .mix-content h1,
@@ -68,8 +68,8 @@
 
 .mix-project-meta {
   display: grid;
-  margin: 0;
-  padding: 0;
+  margin: var(--space-zero);
+  padding: var(--space-zero);
   border-top: var(--border-width) solid var(--line);
   border-bottom: var(--border-width) solid var(--line);
 }
@@ -334,7 +334,7 @@
 }
 
 .mix-results-grid h3 {
-  margin-top: 0;
+  margin-top: var(--space-zero);
 }
 
 .mix-customer-note {
@@ -414,8 +414,8 @@
   }
 
   .mix-scope {
-    margin-top: 0;
-    padding-top: 0;
+    margin-top: var(--space-zero);
+    padding-top: var(--space-zero);
   }
 
   .mix-scope .mix-three-column {

@@ -28,7 +28,7 @@
 html,
 body {
   min-height: 100%;
-  margin: 0;
+  margin: var(--space-zero);
 }
 
 img {
@@ -73,8 +73,8 @@ img {
 .case-page .page-shell > .site-nav {
   min-height: var(--space-6);
   padding-top: var(--space-4);
-  padding-bottom: 0;
-  margin-bottom: 0;
+  padding-bottom: var(--space-zero);
+  margin-bottom: var(--space-zero);
 }
 
 .case-page .page-shell > .site-footer {
@@ -116,7 +116,7 @@ img {
 }
 
 h1 {
-  margin: 0;
+  margin: var(--space-zero);
 }
 
 /* Site chrome is not editorial prose. The Microsoft page carries type-body on
@@ -179,12 +179,12 @@ h1 {
 
 .case-page :is(.mix-footer, .drive-footer, .core-cta) h2 {
   max-width: var(--measure-title);
-  margin: 0;
+  margin: var(--space-zero);
 }
 
 .case-page :is(.mix-footer, .drive-footer, .core-cta) > p {
   max-width: var(--measure);
-  margin: 0;
+  margin: var(--space-zero);
   color: var(--text-muted);
 }
 

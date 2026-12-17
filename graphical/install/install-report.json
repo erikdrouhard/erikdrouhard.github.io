@@ -1,0 +1,1381 @@
+{
+  "format": "graphical-install-report-v1",
+  "dryRun": false,
+  "project": "graphical",
+  "inputs": {
+    "inventory": "graphical/install/style-inventory.json",
+    "input": "graphical/install/import.json",
+    "keep": []
+  },
+  "totals": [
+    {
+      "label": "Colors",
+      "before": 3,
+      "after": 3,
+      "derived": 0,
+      "kept": 0
+    },
+    {
+      "label": "Letter spacing",
+      "before": 1,
+      "after": 0,
+      "derived": 0,
+      "kept": 1
+    },
+    {
+      "label": "Spacing",
+      "before": 7,
+      "after": 5,
+      "derived": 1,
+      "kept": 0
+    },
+    {
+      "label": "Borders",
+      "before": 1,
+      "after": 1,
+      "derived": 0,
+      "kept": 0
+    }
+  ],
+  "families": {
+    "color": {
+      "rewritten": 0,
+      "removed": 0,
+      "skipped": 0,
+      "tokens": 180,
+      "kept": 6,
+      "preserved": 167
+    },
+    "spacing": {
+      "rewritten": 99,
+      "removed": 0,
+      "skipped": 0,
+      "tokens": 211,
+      "kept": 0,
+      "preserved": 92
+    },
+    "font-family": {
+      "rewritten": 0,
+      "removed": 0,
+      "skipped": 36,
+      "tokens": 0,
+      "kept": 0,
+      "preserved": 10
+    },
+    "token": {
+      "rewritten": 33,
+      "removed": 0,
+      "skipped": 0,
+      "tokens": 0,
+      "kept": 0,
+      "preserved": 0
+    },
+    "letter-spacing": {
+      "rewritten": 0,
+      "removed": 0,
+      "skipped": 0,
+      "tokens": 0,
+      "kept": 8,
+      "preserved": 0
+    },
+    "radius": {
+      "rewritten": 3,
+      "removed": 0,
+      "skipped": 0,
+      "tokens": 0,
+      "kept": 0,
+      "preserved": 3
+    }
+  },
+  "files": [
+    "src/styles/case.css",
+    "src/styles/prototype-card-stack.css",
+    "src/styles/testimonials.css",
+    "src/styles/theme.css",
+    "src/styles/tokens.css",
+    "src/styles/work/condition-stack-demo.css",
+    "src/styles/work/dragon-drive.css",
+    "src/styles/work/microsoft.css",
+    "src/styles/work/mix-dialog.css",
+    "src/styles/work/verse-design-system.css"
+  ],
+  "written": [
+    "graphical/project.json",
+    "graphical/themes/graphical.json",
+    "graphical/role-map.json",
+    "graphical/generated/theme.css",
+    "graphical/README.md",
+    "graphical/install/install-report.json",
+    "graphical/install/install-report.md"
+  ],
+  "fonts": {
+    "font-primary": "body",
+    "font-mono": "data"
+  },
+  "changes": [
+    {
+      "path": "src/styles/case.css",
+      "line": 31,
+      "text": "html,body {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/case.css",
+      "line": 76,
+      "text": ".case-page .page-shell>.site-nav {padding-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/case.css",
+      "line": 77,
+      "text": ".case-page .page-shell>.site-nav {margin-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/case.css",
+      "line": 119,
+      "text": "h1 {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/case.css",
+      "line": 182,
+      "text": ".case-page :is(.mix-footer,.drive-footer,.core-cta) h2 {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/case.css",
+      "line": 187,
+      "text": ".case-page :is(.mix-footer,.drive-footer,.core-cta)>p {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/case.css",
+      "line": 221,
+      "text": ":where(.core-ai-page .prototype-loop-output,.core-ai-page .recommendation,.core-ai-page .sprint-step,.core-ai-page .outcome,.core-ai-page .bridge,.core-ai-page .map-of-truth,.core-ai-page .prototype,.mix-callout,.mix-three-column>div,.mix-four-column>div,.mix-action-list>article,.drive-map-step,.mix-page--verse .mix-three-column--media>figure,.mix-page--verse .mix-four-column--media>figure) {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/prototype-card-stack.css",
+      "line": 12,
+      "text": ".stack-prototype .stack-tabs kbd {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/prototype-card-stack.css",
+      "line": 13,
+      "text": ".stack-prototype .deck {margin-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/prototype-card-stack.css",
+      "line": 43,
+      "text": ".stack-prototype .stack-tabs button {gap:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/prototype-card-stack.css",
+      "line": 53,
+      "text": ".stack-prototype .stack-help p {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/prototype-card-stack.css",
+      "line": 31,
+      "text": "--primary: var(--accent)",
+      "family": "token",
+      "after": "var(--color-1)"
+    },
+    {
+      "path": "src/styles/prototype-card-stack.css",
+      "line": 37,
+      "text": "--primary: var(--accent)",
+      "family": "token",
+      "after": "var(--color-1)"
+    },
+    {
+      "path": "src/styles/testimonials.css",
+      "line": 16,
+      "text": ".testimonial {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/testimonials.css",
+      "line": 29,
+      "text": ".testimonial blockquote {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 10,
+      "text": "html,body {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 11,
+      "text": "html,body {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 85,
+      "text": ".site-nav {margin-bottom:var(--section)}",
+      "family": "spacing",
+      "after": "var(--space-xxl)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 206,
+      "text": ".card.close-card {gap:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 254,
+      "text": ".section-head h2 {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 339,
+      "text": ".card h2 {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 343,
+      "text": ".card p {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 415,
+      "text": ".card.close-card {margin-top:var(--section)}",
+      "family": "spacing",
+      "after": "var(--space-xxl)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 444,
+      "text": ".case-header {margin-bottom:var(--section)}",
+      "family": "spacing",
+      "after": "var(--space-xxl)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 469,
+      "text": ".case-meta dd {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 537,
+      "text": ".prose pre code {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 598,
+      "text": ".case-nav {margin-top:var(--section)}",
+      "family": "spacing",
+      "after": "var(--space-xxl)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 612,
+      "text": ".case-nav h4 {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 706,
+      "text": ".work-head :is(h1,h2) {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 752,
+      "text": ".portrait {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 773,
+      "text": ".view-work-card .close-line {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 789,
+      "text": ".theme-toggle {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 952,
+      "text": ".about-page .shell {padding-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 1029,
+      "text": ".egg-status {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 20,
+      "text": "--font-primary: \"Newsreader Variable\", \"Newsreader\", Georgia, \"Times New Roman\", serif",
+      "family": "token",
+      "after": "var(--font-body)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 21,
+      "text": "--font-mono: \"JetBrains Mono Variable\", \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo,\n    Consolas, monospace",
+      "family": "token",
+      "after": "var(--font-data)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 59,
+      "text": "--space-1: 12px",
+      "family": "token",
+      "after": "var(--space-xs)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 60,
+      "text": "--space-2: 16px",
+      "family": "token",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 61,
+      "text": "--space-3: 20px",
+      "family": "token",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 62,
+      "text": "--space-4: 36px",
+      "family": "token",
+      "after": "var(--space-l)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 63,
+      "text": "--space-5: 54px",
+      "family": "token",
+      "after": "var(--space-xl)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 64,
+      "text": "--space-6: 72px",
+      "family": "token",
+      "after": "var(--space-xxl)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 65,
+      "text": "--space-7: 112px",
+      "family": "token",
+      "after": "calc(var(--space-xxl) * 1.5)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 134,
+      "text": "--page-site: var(--neutral-100)",
+      "family": "token",
+      "after": "var(--neutral-1)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 136,
+      "text": "--text: var(--neutral-1000)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 137,
+      "text": "--primary: var(--green-500)",
+      "family": "token",
+      "after": "var(--color-1)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 150,
+      "text": "--border-width: 1px",
+      "family": "token",
+      "after": "var(--border-s)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 159,
+      "text": "--duration: 150ms",
+      "family": "token",
+      "after": "var(--motion-duration)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 160,
+      "text": "--duration-slow: 450ms",
+      "family": "token",
+      "after": "var(--motion-large-duration)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 205,
+      "text": "--page-site: var(--page-dark)",
+      "family": "token",
+      "after": "var(--neutral-1)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 206,
+      "text": "--text: var(--text-dark)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 207,
+      "text": "--primary: var(--green-200)",
+      "family": "token",
+      "after": "var(--color-1)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 244,
+      "text": "--duration: 0ms",
+      "family": "token",
+      "after": "var(--motion-duration)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 245,
+      "text": "--duration-slow: 0ms",
+      "family": "token",
+      "after": "var(--motion-large-duration)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 263,
+      "text": "--primary: var(--accent)",
+      "family": "token",
+      "after": "var(--color-1)"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "line": 271,
+      "text": "--primary: var(--stack-pigment)",
+      "family": "token",
+      "after": "var(--color-1)"
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 67,
+      "text": ".condition-demo button {border-radius:0}",
+      "family": "radius",
+      "after": "var(--radius-zero)"
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 117,
+      "text": ".condition-demo__invitation {border-radius:0}",
+      "family": "radius",
+      "after": "var(--radius-zero)"
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 154,
+      "text": ".condition-demo__legend {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 175,
+      "text": ".condition-demo__legend i,.cs-action__icon {border-radius:0}",
+      "family": "radius",
+      "after": "var(--radius-zero)"
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 513,
+      "text": ".cs-block.is-nested {margin-left:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 13,
+      "text": ".drive-main {padding-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 18,
+      "text": ".drive-content {gap:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 29,
+      "text": ".drive-content h1,.drive-content h2,.drive-content h3,.drive-content p,.drive-content figure,.drive-content blockquote,.drive-content dl,.drive-content dd {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 74,
+      "text": ".drive-badges {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 75,
+      "text": ".drive-badges {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 104,
+      "text": ".drive-video-frame {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 173,
+      "text": ".drive-context {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 181,
+      "text": ".drive-context>div {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 187,
+      "text": ".drive-context>div:first-child {padding-left:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 191,
+      "text": ".drive-context>div:last-child {padding-right:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 266,
+      "text": ".drive-moments article {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 271,
+      "text": ".drive-moments article:first-child {padding-left:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 275,
+      "text": ".drive-moments article:last-child {padding-right:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 299,
+      "text": ".drive-interaction-map {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 334,
+      "text": ".drive-callout {padding-left:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 341,
+      "text": ".drive-translation-flow {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 342,
+      "text": ".drive-translation-flow {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 351,
+      "text": ".drive-translation-flow li {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 358,
+      "text": ".drive-translation-flow li:nth-child(odd) {padding-left:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 362,
+      "text": ".drive-translation-flow li:nth-child(even) {padding-right:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 374,
+      "text": ".drive-role-note {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 386,
+      "text": ".drive-section-showcase {padding-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 498,
+      "text": ".drive-section-showcase {padding-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 98,
+      "text": "--text: var(--text-dark)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 293,
+      "text": "--text: var(--text-dark)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    },
+    {
+      "path": "src/styles/work/dragon-drive.css",
+      "line": 397,
+      "text": "--text: var(--text-dark)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 21,
+      "text": ".core-ai-page .core-main {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 33,
+      "text": ".core-ai-page h1,.core-ai-page h2,.core-ai-page h3,.core-ai-page p,.core-ai-page blockquote,.core-ai-page figure {margin-top:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 50,
+      "text": ".core-ai-page p:last-child {margin-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 80,
+      "text": ".core-ai-page .hero-copy>* {margin-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 108,
+      "text": ".core-ai-page .prototype-loop {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 164,
+      "text": ".core-ai-page .snapshot {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 165,
+      "text": ".core-ai-page .snapshot {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 179,
+      "text": ".core-ai-page .snapshot li {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 203,
+      "text": ".core-ai-page .section-rule {padding-top:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 224,
+      "text": ".core-ai-page .recommendation {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 230,
+      "text": ".core-ai-page .recommendation-attribution {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 248,
+      "text": ".core-ai-page .recommendation-quote {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 286,
+      "text": ".core-ai-page .timeline {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 287,
+      "text": ".core-ai-page .timeline {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 321,
+      "text": ".core-ai-page .timeline h3,.core-ai-page .timeline p {margin-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 336,
+      "text": ".core-ai-page .pullquote {margin-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 337,
+      "text": ".core-ai-page .pullquote {padding-left:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 357,
+      "text": ".core-ai-page .architecture-frame {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 392,
+      "text": ".core-ai-page .bridge h2 {margin-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 427,
+      "text": ".core-ai-page .system-layer {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 465,
+      "text": ".core-ai-page .public-link:nth-child(even) {padding-right:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 466,
+      "text": ".core-ai-page .public-link:nth-child(even) {padding-left:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 493,
+      "text": ".core-ai-page .applied-work-link,.core-ai-page .scope-note {padding-left:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 527,
+      "text": ".core-ai-page .evidence-key {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 534,
+      "text": ".core-ai-page .evidence-key .label {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 556,
+      "text": ".core-ai-page .footer-inner p {margin-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 565,
+      "text": ".core-ai-page .applied-work {row-gap:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 595,
+      "text": ".core-ai-page .applied-work-link {row-gap:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 653,
+      "text": ".core-ai-page .section-rule {padding-top:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 101,
+      "text": "--text: var(--text-dark)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 403,
+      "text": "--text: var(--text-dark)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 17,
+      "text": ".mix-main {padding-bottom:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 22,
+      "text": ".mix-content {gap:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 28,
+      "text": ".mix-content :where(h1,h2,h3,p,figure,dt,dd) {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 71,
+      "text": ".mix-project-meta {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 72,
+      "text": ".mix-project-meta {padding:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 104,
+      "text": ".mix-hero-visual {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 317,
+      "text": ".mix-figure {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 337,
+      "text": ".mix-results-grid h3 {margin-top:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 361,
+      "text": ".mix-metrics article {padding:var(--case-inset)}",
+      "family": "spacing",
+      "after": "var(--space-s)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 417,
+      "text": ".mix-scope {margin-top:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 418,
+      "text": ".mix-scope {padding-top:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 98,
+      "text": "--text: var(--text-dark)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 312,
+      "text": "--text: var(--text-dark)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    },
+    {
+      "path": "src/styles/work/mix-dialog.css",
+      "line": 346,
+      "text": "--text: var(--text-dark)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    },
+    {
+      "path": "src/styles/work/verse-design-system.css",
+      "line": 41,
+      "text": ".mix-page--verse .mix-three-column--media>figure,.mix-page--verse .mix-four-column--media>figure {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/verse-design-system.css",
+      "line": 73,
+      "text": ".mix-page--verse .mix-three-column--definitions dt,.mix-page--verse .mix-three-column--definitions dd {margin:0}",
+      "family": "spacing",
+      "after": "var(--space-zero)"
+    },
+    {
+      "path": "src/styles/work/verse-design-system.css",
+      "line": 157,
+      "text": "--text: var(--text-dark)",
+      "family": "token",
+      "after": "var(--neutral-10)"
+    }
+  ],
+  "skipped": [
+    {
+      "path": "src/styles/prototype-card-stack.css",
+      "line": 10,
+      "text": ".stack-prototype .stack-tabs button {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 17,
+      "text": "body {font:var(--type-body)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 64,
+      "text": ".type-support {font:var(--type-support)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 65,
+      "text": ".type-label {font:var(--type-label)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 66,
+      "text": ".type-body {font:var(--type-body)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 67,
+      "text": ".type-body-small {font:var(--type-body-small)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 69,
+      "text": ".type-meta {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 144,
+      "text": "kbd {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 462,
+      "text": ".case-meta dt {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 470,
+      "text": ".case-meta dd {font:var(--type-body)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 477,
+      "text": ".prose {font:var(--type-body)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 486,
+      "text": ".prose h3 {font:var(--type-support)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 520,
+      "text": ".prose blockquote {font:var(--type-body)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 524,
+      "text": ".prose code {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 540,
+      "text": ".prose pre code {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 558,
+      "text": ".figure figcaption {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 587,
+      "text": ".metric .cap {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/theme.css",
+      "line": 605,
+      "text": ".case-nav .dir {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 22,
+      "text": "condition-stack-demo {font:var(--type-body-small)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 49,
+      "text": ".condition-demo__title strong {font:var(--type-support)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 55,
+      "text": ".condition-demo__title span,.condition-demo__legend {font:var(--type-body-small)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 137,
+      "text": ".condition-demo__invitation span {font:var(--type-body)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 142,
+      "text": ".condition-demo__invitation .condition-demo__invitation-kicker {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 176,
+      "text": ".condition-demo__legend i,.cs-action__icon {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 243,
+      "text": ".cs-grip {font:var(--type-support)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 248,
+      "text": ".cs-block__identity strong {font:var(--type-body-small)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 268,
+      "text": ".condition-demo .cs-tool,.condition-demo .cs-branch__move {font:var(--type-body-small)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 275,
+      "text": ".condition-demo .cs-add-elseif {font:var(--type-body-small)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 313,
+      "text": ".cs-branch__label {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 321,
+      "text": ".cs-expression {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 373,
+      "text": ".cs-action__copy span:first-child {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 381,
+      "text": ".cs-action__copy code {font:var(--type-meta)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 400,
+      "text": ".condition-demo .cs-add-trigger,.condition-demo .cs-move-here {font:var(--type-body-small)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/condition-stack-demo.css",
+      "line": 432,
+      "text": ".condition-demo .cs-add-menu button {font:var(--type-body-small)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 259,
+      "text": ".core-ai-page .recommendation-quote::before {font:var(--type-support)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    },
+    {
+      "path": "src/styles/work/microsoft.css",
+      "line": 268,
+      "text": ".core-ai-page .recommendation-quote::after {font:var(--type-support)}",
+      "family": "font-family",
+      "reason": "unsupported-value",
+      "detail": "Unsupported font shorthand; use explicit font-family, font-size, font-weight and line-height declarations."
+    }
+  ],
+  "kept": [
+    {
+      "key": "letter-spacing:0.08em",
+      "family": "letter-spacing",
+      "value": "0.08em",
+      "reason": "range"
+    }
+  ],
+  "overrides": [],
+  "choices": [],
+  "tidied": [],
+  "multiples": [
+    {
+      "label": "XXL × 1.5",
+      "value": "calc(var(--space-xxl) * 1.5)",
+      "px": 108,
+      "uses": 1,
+      "files": 1,
+      "examples": [
+        {
+          "text": "--space-7: calc(var(--space-xxl) * 1.5)",
+          "uses": 1
+        }
+      ]
+    }
+  ],
+  "scales": [],
+  "warnings": [],
+  "coverage": []
+}

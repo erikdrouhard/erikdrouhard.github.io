@@ -17,9 +17,8 @@
   /* -- Faces -------------------------------------------------------------
      Two typefaces. Both arrive via Fontsource in BaseLayout, so neither
      needs an @font-face block. */
-  --font-primary: "Newsreader Variable", "Newsreader", Georgia, "Times New Roman", serif;
-  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo,
-    Consolas, monospace;
+  --font-primary: var(--font-body);
+  --font-mono: var(--font-data);
 
   /* -- Type scale --------------------------------------------------------
      Written in the CSS `font` shorthand order — weight size/leading family —
@@ -56,13 +55,13 @@
 
   /* -- Spacing — one scale ----------------------------------------------
      Matches the type scale. Nothing on the site is spaced off it. */
-  --space-1: 12px;
-  --space-2: 16px;
-  --space-3: 20px;
-  --space-4: 36px;
-  --space-5: 54px;
-  --space-6: 72px;
-  --space-7: 112px;
+  --space-1: var(--space-xs);
+  --space-2: var(--space-s);
+  --space-3: var(--space-s);
+  --space-4: var(--space-l);
+  --space-5: var(--space-xl);
+  --space-6: var(--space-xxl);
+  --space-7: calc(var(--space-xxl) * 1.5);
 
   /* Case-study page gutters and the single inset for editorial containers. */
   --case-gutter: var(--space-3);
@@ -131,10 +130,10 @@
   --teal-500: oklch(var(--tone-500-l) var(--tone-500-c) var(--hue-teal));
 
   /* Theme roles only remap existing steps. No page-local shades. */
-  --page-site: var(--neutral-100);
+  --page-site: var(--neutral-1);
   --page: var(--page-site);
-  --text: var(--neutral-1000);
-  --primary: var(--green-500);
+  --text: var(--neutral-10);
+  --primary: var(--color-1);
   --page-dark: var(--neutral-900);
   --text-dark: var(--neutral-100);
   --accent-l: var(--tone-500-l);
@@ -147,7 +146,7 @@
   --accent-hue-verse: var(--hue-pink);
 
   /* Existing stroke, focus and state values, consolidated by purpose. */
-  --border-width: 1px;
+  --border-width: var(--border-s);
   --focus-width: 2px;
   --focus-offset: 2px;
   --opacity-disabled: .34;
@@ -156,8 +155,8 @@
   /* -- Shared motion — two durations, one easing --------------------------
      Easing is the literal keyword `ease-out` at the point of use; there is
      no token for it, so no other curve can be typed. */
-  --duration: 150ms;
-  --duration-slow: 450ms;
+  --duration: var(--motion-duration);
+  --duration-slow: var(--motion-large-duration);
 
   /* -- Shared layers — three roles; the isolated card deck orders its layers. */
   --layer-base: 0;
@@ -202,9 +201,6 @@
    palette is a stored choice rather than a system preference. Theme roles
    select existing scale stops; dependent recipes re-derive automatically. */
 [data-theme="dark"] {
-  --page-site: var(--page-dark);
-  --text: var(--text-dark);
-  --primary: var(--green-200);
   --accent-l: var(--accent-l-dark);
   --accent-c: var(--accent-c-dark);
 

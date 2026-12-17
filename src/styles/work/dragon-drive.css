@@ -10,12 +10,12 @@
 }
 
 .drive-main {
-  padding-bottom: 0;
+  padding-bottom: var(--space-zero);
   align-items: stretch;
 }
 
 .drive-content {
-  gap: 0;
+  gap: var(--space-zero);
 }
 
 .drive-content h1,
@@ -26,7 +26,7 @@
 .drive-content blockquote,
 .drive-content dl,
 .drive-content dd {
-  margin: 0;
+  margin: var(--space-zero);
 }
 
 /* Section headings use the reading measure; the display measure is for H1. */
@@ -71,8 +71,8 @@
 
 .drive-badges {
   display: flex;
-  margin: 0;
-  padding: 0;
+  margin: var(--space-zero);
+  padding: var(--space-zero);
   flex-wrap: wrap;
   gap: var(--space-1);
   list-style: none;
@@ -170,7 +170,7 @@
 
 .drive-context {
   display: grid;
-  padding: 0;
+  padding: var(--space-zero);
   border-block: var(--border-width) solid var(--line);
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
@@ -184,11 +184,11 @@
 }
 
 .drive-context > div:first-child {
-  padding-left: 0;
+  padding-left: var(--space-zero);
 }
 
 .drive-context > div:last-child {
-  padding-right: 0;
+  padding-right: var(--space-zero);
 }
 
 .drive-context > div + div {
@@ -268,11 +268,11 @@
 }
 
 .drive-moments article:first-child {
-  padding-left: 0;
+  padding-left: var(--space-zero);
 }
 
 .drive-moments article:last-child {
-  padding-right: 0;
+  padding-right: var(--space-zero);
 }
 
 .drive-moments article + article {
@@ -338,8 +338,8 @@
 
 .drive-translation-flow {
   display: grid;
-  margin: 0;
-  padding: 0;
+  margin: var(--space-zero);
+  padding: var(--space-zero);
   border-top: var(--border-width) solid var(--line);
   list-style: none;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -355,11 +355,11 @@
 }
 
 .drive-translation-flow li:nth-child(odd) {
-  padding-left: 0;
+  padding-left: var(--space-zero);
 }
 
 .drive-translation-flow li:nth-child(even) {
-  padding-right: 0;
+  padding-right: var(--space-zero);
   border-left: var(--border-width) solid var(--line);
 }
 
@@ -383,7 +383,7 @@
 }
 
 .drive-section-showcase {
-  padding-bottom: 0;
+  padding-bottom: var(--space-zero);
 }
 
 .drive-highlight video {
@@ -495,7 +495,7 @@
   }
 
   .drive-section-showcase {
-    padding-bottom: 0;
+    padding-bottom: var(--space-zero);
   }
 
   .drive-context,
