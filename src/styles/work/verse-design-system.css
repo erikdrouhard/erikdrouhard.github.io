@@ -38,7 +38,7 @@
 .mix-page--verse .mix-four-column--media > figure {
   display: grid;
   min-width: 0;
-  margin: 0;
+  margin: var(--space-zero);
   align-content: start;
   gap: var(--space-2);
 }
@@ -70,7 +70,7 @@
 
 .mix-page--verse .mix-three-column--definitions dt,
 .mix-page--verse .mix-three-column--definitions dd {
-  margin: 0;
+  margin: var(--space-zero);
 }
 
 .mix-page--verse .mix-reading--followup {

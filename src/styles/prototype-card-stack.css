@@ -9,8 +9,8 @@
 .stack-prototype .stack-tabs { grid-area: nav; display: grid; gap: var(--space-1); }
 .stack-prototype .stack-tabs button { display: flex; align-items: center; justify-content: flex-start; gap: var(--space-1); padding: var(--space-1); min-height: var(--target-min); touch-action: manipulation; border: var(--border-width) solid var(--line); background: var(--surface); color: var(--text-muted); cursor: pointer; font: var(--type-meta); text-transform: none; }
 .stack-prototype .stack-tabs button[aria-pressed="true"] { border-color: var(--accent); color: var(--text); background: var(--accent-soft); }
-.stack-prototype .stack-tabs kbd { padding: 0; border: 0; background: none; color: inherit; }
-.stack-prototype .deck { grid-area: card; position: relative; isolation: isolate; margin-right: var(--space-2); margin-bottom: 0; }
+.stack-prototype .stack-tabs kbd { padding: var(--space-zero); border: 0; background: none; color: inherit; }
+.stack-prototype .deck { grid-area: card; position: relative; isolation: isolate; margin-right: var(--space-2); margin-bottom: var(--space-zero); }
 .stack-prototype .deck::before,.stack-prototype .deck::after { content: ''; position: absolute; inset: 0; border: var(--border-width) solid var(--line); background: var(--page); transform: translate(var(--space-2),var(--space-2)); }
 .stack-prototype .deck::after { transform: translate(calc(var(--space-2) / 2),calc(var(--space-2) / 2)); }
 .stack-prototype .stack-sizer { display: grid; }
@@ -40,7 +40,7 @@
  /* Keep case names intact. Narrow screens scroll this rail rather than
     squeezing labels or expanding the page. */
  .stack-prototype .stack-tabs { grid-template-columns: repeat(4,minmax(max-content,1fr)); gap: var(--space-1); min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; }
- .stack-prototype .stack-tabs button { flex-direction: column; justify-content: center; gap: 0; padding: var(--space-1) 0; min-width: var(--target-min); white-space: nowrap; }
+ .stack-prototype .stack-tabs button { flex-direction: column; justify-content: center; gap: var(--space-zero); padding: var(--space-1) 0; min-width: var(--target-min); white-space: nowrap; }
 
 }
 @media (prefers-reduced-motion: reduce) {
@@ -50,7 +50,7 @@
 }
 
 .stack-prototype .stack-tabs[hidden], .stack-prototype .stack-help[hidden], .stack-prototype .deck-card[hidden] { display: none; }
-.stack-prototype .stack-help p { margin: 0; }
+.stack-prototype .stack-help p { margin: var(--space-zero); }
 .stack-prototype .stack-shortcuts { display: inline-flex; align-items: center; gap: var(--space-1); min-height: var(--target-min); cursor: pointer; }
 .stack-prototype .stack-shortcuts input { accent-color: var(--primary); }
 

@@ -13,7 +13,7 @@
 
 .testimonial {
   display: grid;
-  margin: 0;
+  margin: var(--space-zero);
   padding: var(--space-4) 0 0;
   /* Deliberate change from main-ref, which hardcodes its own black here and
      never overrides it for dark. That only misrendered for the minority of live
@@ -26,7 +26,7 @@
 }
 
 .testimonial blockquote {
-  margin: 0;
+  margin: var(--space-zero);
   text-wrap: pretty;
 }
 

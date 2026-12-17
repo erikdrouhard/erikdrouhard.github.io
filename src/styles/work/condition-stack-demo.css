@@ -64,7 +64,7 @@ condition-stack-demo {
 .condition-demo button {
   min-height: var(--space-5);
   border: 0;
-  border-radius: 0;
+  border-radius: var(--radius-zero);
   font: inherit;
   touch-action: manipulation;
   cursor: pointer;
@@ -114,7 +114,7 @@ condition-stack-demo {
   min-height: var(--space-5);
   padding: var(--space-2) var(--space-3);
   border: 0;
-  border-radius: 0;
+  border-radius: var(--radius-zero);
   appearance: none;
   background: var(--accent);
   color: var(--page);
@@ -151,7 +151,7 @@ condition-stack-demo {
 
 .condition-demo__legend {
   display: flex;
-  margin: 0;
+  margin: var(--space-zero);
   padding: var(--space-1) var(--space-3) var(--space-2);
   border-top: var(--border-width) solid var(--line);
   background: var(--page);
@@ -172,7 +172,7 @@ condition-stack-demo {
   display: inline-grid;
   width: var(--space-3);
   height: var(--space-3);
-  border-radius: 0;
+  border-radius: var(--radius-zero);
   font: var(--type-meta);
   font-style: normal;
   place-items: center;
@@ -510,7 +510,7 @@ condition-stack-demo {
   }
 
   .cs-block.is-nested {
-    margin-left: 0;
+    margin-left: var(--space-zero);
   }
 
   .cs-block.is-nested .cs-block__identity > .cs-drag-handle > span:last-child {

@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 2,
+  "name": "Erik Drouhard",
+  "theme": {
+    "name": "Imported",
+    "iconStyle": "outlined",
+    "animation": {
+      "duration": 150,
+      "easing": [0, 0, 0.58, 1],
+      "large": {
+        "duration": 450,
+        "easing": [0, 0, 0.58, 1]
+      },
+      "popupScale": 1,
+      "pressDistance": 0
+    },
+    "colors": {
+      "light": {
+        "neutral-1": "#ffffff",
+        "neutral-2": "#f2f2f2",
+        "neutral-3": "#e6e6e6",
+        "neutral-4": "#d9d9d9",
+        "neutral-5": "#bfbfbf",
+        "neutral-6": "#8c8c8c",
+        "neutral-7": "#666666",
+        "neutral-8": "#474747",
+        "neutral-9": "#242424",
+        "neutral-10": "#000000",
+        "success": "#76ef6b",
+        "warning": "#ffa344",
+        "error": "#ff5263",
+        "color-1": "#346845"
+      },
+      "dark": {
+        "neutral-1": "#0b0b0b",
+        "neutral-2": "#171717",
+        "neutral-3": "#232323",
+        "neutral-4": "#303030",
+        "neutral-5": "#484848",
+        "neutral-6": "#797979",
+        "neutral-7": "#9d9d9d",
+        "neutral-8": "#bbbbbb",
+        "neutral-9": "#dddddd",
+        "neutral-10": "#ffffff",
+        "success": "#76ef6b",
+        "warning": "#ffa344",
+        "error": "#ff5263",
+        "color-1": "#abc6b2"
+      }
+    },
+    "spacing": {
+      "zero": 0,
+      "xxs": 6,
+      "xs": 12,
+      "s": 18,
+      "m": 24,
+      "l": 36,
+      "xl": 48,
+      "xxl": 72
+    },
+    "letterSpacing": {
+      "xs": -0.02,
+      "s": -0.01,
+      "m": 0,
+      "l": 0.01,
+      "xl": 0.02
+    },
+    "text": {
+      "xxs": {
+        "size": 9.433541409,
+        "lineHeight": 13.206957972
+      },
+      "xs": {
+        "size": 11.542443379,
+        "lineHeight": 15.389924505
+      },
+      "s": {
+        "size": 13.730497995,
+        "lineHeight": 19.614997135
+      },
+      "m": {
+        "size": 16,
+        "lineHeight": 24
+      },
+      "l": {
+        "size": 24.961005877,
+        "lineHeight": 33.281341169
+      },
+      "xl": {
+        "size": 38.940738398,
+        "lineHeight": 43.267487109
+      },
+      "xxl": {
+        "size": 54,
+        "lineHeight": 58.5
+      }
+    },
+    "fonts": {
+      "body": {
+        "family": "\"Newsreader Variable\", \"Newsreader\", Georgia, \"Times New Roman\", serif",
+        "weights": {
+          "regular": 400,
+          "medium": 500,
+          "heavy": 700
+        }
+      },
+      "display": {
+        "family": "\"Newsreader Variable\", \"Newsreader\", Georgia, \"Times New Roman\", serif",
+        "weights": {
+          "regular": 400,
+          "medium": 500,
+          "heavy": 700
+        }
+      },
+      "data": {
+        "family": "\"JetBrains Mono Variable\", \"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+        "weights": {
+          "regular": 400,
+          "medium": 500,
+          "heavy": 700
+        }
+      }
+    },
+    "radius": {
+      "zero": 0,
+      "xs": 2,
+      "s": 4,
+      "m": 8,
+      "l": 12,
+      "xl": 16,
+      "full": 9999
+    },
+    "border": {
+      "none": 0,
+      "s": 1,
+      "m": 1,
+      "l": 2
+    },
+    "shadows": {
+      "s": {
+        "x": 0,
+        "y": 1,
+        "blur": 2,
+        "spread": 0,
+        "opacity": 0,
+        "color": {
+          "light": "neutral-10",
+          "dark": "neutral-1"
+        }
+      },
+      "m": {
+        "x": 0,
+        "y": 8,
+        "blur": 24,
+        "spread": 0,
+        "opacity": 0,
+        "color": {
+          "light": "neutral-10",
+          "dark": "neutral-1"
+        }
+      },
+      "l": {
+        "x": 0,
+        "y": 12,
+        "blur": 30,
+        "spread": 0,
+        "opacity": 0,
+        "color": {
+          "light": "neutral-10",
+          "dark": "neutral-1"
+        }
+      }
+    },
+    "display": {
+      "xxs": {
+        "size": 81,
+        "lineHeight": 87.75
+      },
+      "xs": {
+        "size": 121.5,
+        "lineHeight": 131.625
+      },
+      "s": {
+        "size": 182.25,
+        "lineHeight": 197.4375
+      },
+      "m": {
+        "size": 273.375,
+        "lineHeight": 296.15625
+      },
+      "l": {
+        "size": 410.0625,
+        "lineHeight": 444.23437499999994
+      },
+      "xl": {
+        "size": 615.09375,
+        "lineHeight": 666.3515625
+      },
+      "xxl": {
+        "size": 922.640625,
+        "lineHeight": 999.5273437499999
+      }
+    },
+    "characterProfile": "imported",
+    "adjustmentBaseline": {
+      "version": 1,
+      "textM": 16,
+      "text": {
+        "xxs": {
+          "size": 9.433541409,
+          "lineHeight": 13.206957972
+        },
+        "xs": {
+          "size": 11.542443379,
+          "lineHeight": 15.389924505
+        },
+        "s": {
+          "size": 13.730497995,
+          "lineHeight": 19.614997135
+        },
+        "m": {
+          "size": 16,
+          "lineHeight": 24
+        },
+        "l": {
+          "size": 24.961005877,
+          "lineHeight": 33.281341169
+        },
+        "xl": {
+          "size": 38.940738398,
+          "lineHeight": 43.267487109
+        },
+        "xxl": {
+          "size": 54,
+          "lineHeight": 58.5
+        }
+      },
+      "display": {
+        "xxs": {
+          "size": 81,
+          "lineHeight": 87.75
+        },
+        "xs": {
+          "size": 121.5,
+          "lineHeight": 131.625
+        },
+        "s": {
+          "size": 182.25,
+          "lineHeight": 197.4375
+        },
+        "m": {
+          "size": 273.375,
+          "lineHeight": 296.15625
+        },
+        "l": {
+          "size": 410.0625,
+          "lineHeight": 444.23437499999994
+        },
+        "xl": {
+          "size": 615.09375,
+          "lineHeight": 666.3515625
+        },
+        "xxl": {
+          "size": 922.640625,
+          "lineHeight": 999.5273437499999
+        }
+      },
+      "spacing": {
+        "zero": 0,
+        "xxs": 6,
+        "xs": 12,
+        "s": 18,
+        "m": 24,
+        "l": 36,
+        "xl": 48,
+        "xxl": 72
+      },
+      "character": {
+        "profile": "imported",
+        "radius": {
+          "zero": 0,
+          "xs": 2,
+          "s": 4,
+          "m": 8,
+          "l": 12,
+          "xl": 16,
+          "full": 9999
+        },
+        "border": {
+          "none": 0,
+          "s": 1,
+          "m": 1,
+          "l": 2
+        },
+        "weights": {
+          "body": {
+            "regular": 400,
+            "medium": 500,
+            "heavy": 700
+          },
+          "display": {
+            "regular": 400,
+            "medium": 500,
+            "heavy": 700
+          },
+          "data": {
+            "regular": 400,
+            "medium": 500,
+            "heavy": 700
+          }
+        }
+      }
+    }
+  },
+  "componentTokens": {}
+}

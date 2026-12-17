@@ -18,7 +18,7 @@
 }
 
 .core-ai-page .core-main {
-  padding: 0;
+  padding: var(--space-zero);
   isolation: isolate;
   width: 100%;
   overflow: hidden;
@@ -30,7 +30,7 @@
 .core-ai-page p,
 .core-ai-page blockquote,
 .core-ai-page figure {
-  margin-top: 0;
+  margin-top: var(--space-zero);
 }
 
 .core-ai-page h1 {
@@ -47,7 +47,7 @@
 }
 
 .core-ai-page p:last-child {
-  margin-bottom: 0;
+  margin-bottom: var(--space-zero);
 }
 
 .core-ai-page .eyebrow,
@@ -77,7 +77,7 @@
 }
 
 .core-ai-page .hero-copy > * {
-  margin-bottom: 0;
+  margin-bottom: var(--space-zero);
 }
 
 .core-ai-page .hero-deck {
@@ -161,8 +161,8 @@
 
 .core-ai-page .snapshot {
   display: grid;
-  margin: 0;
-  padding: 0;
+  margin: var(--space-zero);
+  padding: var(--space-zero);
   overflow: hidden;
   border: var(--border-width) solid var(--line);
   background: var(--surface);
@@ -200,7 +200,7 @@
 }
 
 .core-ai-page .section-rule {
-  padding-top: 0;
+  padding-top: var(--space-zero);
 }
 
 /* A tinted band already ends itself with a change of background, the same way
@@ -221,13 +221,13 @@
 
 .core-ai-page .recommendation {
   display: grid;
-  margin: 0;
+  margin: var(--space-zero);
   gap: var(--space-6);
   grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.38fr);
 }
 
 .core-ai-page .recommendation-attribution {
-  margin: 0;
+  margin: var(--space-zero);
 }
 
 .core-ai-page .recommendation-attribution .eyebrow {
@@ -245,7 +245,7 @@
 
 .core-ai-page .recommendation-quote {
   position: relative;
-  margin: 0;
+  margin: var(--space-zero);
   padding: 0 0 0 var(--case-inset);
   border-left: var(--border-width) solid var(--accent);
 }
@@ -283,8 +283,8 @@
 }
 
 .core-ai-page .timeline {
-  margin: 0;
-  padding: 0;
+  margin: var(--space-zero);
+  padding: var(--space-zero);
   border-left: var(--border-width) solid var(--line);
   list-style: none;
 }
@@ -318,7 +318,7 @@
 
 .core-ai-page .timeline h3,
 .core-ai-page .timeline p {
-  margin-bottom: 0;
+  margin-bottom: var(--space-zero);
 }
 
 .core-ai-page .split {
@@ -333,7 +333,7 @@
 }
 
 .core-ai-page .pullquote {
-  margin-bottom: 0;
+  margin-bottom: var(--space-zero);
   padding-left: var(--case-inset);
   border-left: var(--border-width) solid var(--line);
 }
@@ -389,7 +389,7 @@
 }
 
 .core-ai-page .bridge h2 {
-  margin-bottom: 0;
+  margin-bottom: var(--space-zero);
 }
 
 .core-ai-page .bridge-copy p + p {
@@ -462,7 +462,7 @@
 }
 
 .core-ai-page .public-link:nth-child(even) {
-  padding-right: 0;
+  padding-right: var(--space-zero);
   padding-left: var(--case-inset);
   border-left: var(--border-width) solid var(--line);
 }
@@ -524,14 +524,14 @@
 .core-ai-page .evidence-key {
   display: flex;
   margin: calc(var(--space-4) * -1) 0 0;
-  padding: 0;
+  padding: var(--space-zero);
   flex-wrap: wrap;
   gap: var(--space-1);
   list-style: none;
 }
 
 .core-ai-page .evidence-key .label {
-  margin: 0;
+  margin: var(--space-zero);
 }
 
 .core-ai-page .link-grid {
@@ -553,7 +553,7 @@
 }
 
 .core-ai-page .footer-inner p {
-  margin-bottom: 0;
+  margin-bottom: var(--space-zero);
 }
 
 /* Focus rings and button hover/press are shared with every other page; see
@@ -562,7 +562,7 @@
 @media (min-width: 810px) {
   .core-ai-page .applied-work {
     column-gap: var(--space-6);
-    row-gap: 0;
+    row-gap: var(--space-zero);
     grid-template-rows: auto auto auto;
     align-items: first baseline;
   }
@@ -592,7 +592,7 @@
     grid-column: 2;
     grid-row: 2 / 4;
     grid-template-rows: subgrid;
-    row-gap: 0;
+    row-gap: var(--space-zero);
     align-self: first baseline;
   }
 
@@ -650,7 +650,7 @@
   }
 
   .core-ai-page .section-rule {
-    padding-top: 0;
+    padding-top: var(--space-zero);
   }
 
   .core-ai-page .section-rule .core-shell {
